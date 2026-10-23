@@ -908,7 +908,8 @@ b_events_list = block_group('events-list', 'Events list', [
 
 b_events_intro = block_group('events-intro', 'Events intro', [
     message('block_events_intro', 'Events', 'The events are added and edited under {events}. This section shows the next ones '
-                                            'as cards, soonest first. Cancelled events are left out.'),
+                                            'as cards, soonest first, then past events (newest first) when fewer are coming up. '
+                                            'Cancelled events are left out.'),
     text('ei_eyebrow', 'Small red line', width='50', default_value='At the house', maxlength=40,
          instructions='Above the heading.'),
     heading('ei_title', 'Events'),
@@ -921,7 +922,9 @@ b_events_intro = block_group('events-intro', 'Events intro', [
     page_link('ei_link', 'Button goes to', width='50',
               instructions='Empty: the Events page chosen in {settings} → Events.'),
     number('ei_limit', 'How many events', width='33', min=1, max=6, default_value=3,
-           instructions='The next events by date. Three fill one row.'),
+           instructions='Upcoming events first. Three fill one row.'),
+    true_false('ei_past', 'Add past events', default=1, on='Yes', off='No', width='67',
+               instructions='When fewer events are coming up than the number above, the newest past events fill the rest.'),
     textarea('ei_empty', 'When no event is coming up', rows=2, maxlength=160, default_value='New events are announced soon.',
              instructions='Shown under the heading instead of the cards. Up to 160 characters.'),
 ])

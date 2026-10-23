@@ -16,7 +16,7 @@
                 "class": "",
                 "id": ""
             },
-            "message": "The events are added and edited under {events}. This section shows the next ones as cards, soonest first. Cancelled events are left out.",
+            "message": "The events are added and edited under {events}. This section shows the next ones as cards, soonest first, then past events (newest first) when fewer are coming up. Cancelled events are left out.",
             "new_lines": "wpautop",
             "esc_html": 0
         },
@@ -131,7 +131,7 @@
             "name": "ei_limit",
             "aria-label": "",
             "type": "number",
-            "instructions": "The next events by date. Three fill one row.",
+            "instructions": "Upcoming events first. Three fill one row.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -146,6 +146,26 @@
             "placeholder": "",
             "prepend": "",
             "append": ""
+        },
+        {
+            "key": "field_pm_ei_past",
+            "label": "Add past events",
+            "name": "ei_past",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "When fewer events are coming up than the number above, the newest past events fill the rest.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "67",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Yes",
+            "ui_off_text": "No"
         },
         {
             "key": "field_pm_ei_empty",
@@ -189,5 +209,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1791493913
+    "modified": 1792771716
 }

@@ -15,7 +15,7 @@
  * - label   (string)  Button text, or '' (no button).
  * - link    (string)  Button URL, or '' (no button).
  * - empty   (string)  Text shown when no event is coming up.
- * - events  (array[]) Rows from panmotors_event(), soonest first, cancelled ones left out.
+ * - events  (array[]) Rows from panmotors_event(), upcoming soonest first then past newest first, cancelled ones left out.
  *
  * @package panmotors
  */
@@ -75,7 +75,7 @@ $panmotors_sizes = array(
 				$panmotors_ts    = $panmotors_start->getTimestamp();
 				$panmotors_tz    = $panmotors_start->getTimezone();
 				$panmotors_image = $panmotors_event['main'] ? $panmotors_event['main'] : ( $panmotors_event['images'][0] ?? 0 );
-				$panmotors_note  = in_array( $panmotors_event['status'], array( 'postponed', 'soldout' ), true ) ? $panmotors_event['pill'] : '';
+				$panmotors_note  = $panmotors_event['past'] || in_array( $panmotors_event['status'], array( 'postponed', 'soldout' ), true ) ? $panmotors_event['pill'] : '';
 				$panmotors_meta  = implode( ' · ', array_filter( array( wp_date( 'F Y', $panmotors_ts, $panmotors_tz ), $panmotors_event['place'] ) ) );
 				$panmotors_name  = implode( ', ', array_filter( array( $panmotors_event['title'], wp_date( 'j F Y', $panmotors_ts, $panmotors_tz ), $panmotors_note ) ) );
 				?>
