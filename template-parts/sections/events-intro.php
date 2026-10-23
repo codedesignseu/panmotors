@@ -15,7 +15,7 @@
  * - label   (string)  Button text, or '' (no button).
  * - link    (string)  Button URL, or '' (no button).
  * - empty   (string)  Text shown when no event is coming up.
- * - events  (array[]) Rows from panmotors_event(), upcoming soonest first then past newest first, cancelled ones left out.
+ * - events  (array[]) Rows from panmotors_event(), latest by date first, cancelled ones left out.
  *
  * @package panmotors
  */

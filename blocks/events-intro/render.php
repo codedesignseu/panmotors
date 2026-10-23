@@ -1,8 +1,7 @@
 <?php
 /**
- * Block pm/events-intro (Events intro, Home; _design/home-events/events-intro.html). The next
- * events from the Events post type (pm_event), soonest first, topped up with the newest past events
- * when fewer are coming up (switch ei_past), without cancelled events. Data from
+ * Block pm/events-intro (Events intro, Home; _design/home-events/events-intro.html). The
+ * events from the Events post type (pm_event), latest by date first (past or upcoming), without cancelled events. Data from
  * the block fields, markup in the section view.
  *
  * The button goes to the block's own page, else Settings → Events → Events page, else the
@@ -24,13 +23,12 @@ if ( ! $panmotors_link ) {
 	$panmotors_link = $panmotors_page && 'publish' === get_post_status( $panmotors_page ) ? (string) get_permalink( $panmotors_page ) : (string) get_post_type_archive_link( 'pm_event' );
 }
 
-$panmotors_all   = panmotors_events();
-$panmotors_keep  = static fn( $e ) => 'cancelled' !== $e['status'];
-$panmotors_shown = array_values( array_filter( $panmotors_all['upcoming'], $panmotors_keep ) );
-if ( get_field( 'ei_past' ) || null === get_field( 'ei_past' ) ) { // Unset on blocks saved before the switch: on.
-	$panmotors_shown = array_merge( $panmotors_shown, array_values( array_filter( $panmotors_all['past'], $panmotors_keep ) ) ); // Past: newest first.
-}
-$panmotors_shown = array_slice( $panmotors_shown, 0, $panmotors_limit );
+// Latest by date first, past or upcoming; cancelled events never show.
+$panmotors_shown = array_slice(
+	array_values( array_filter( array_reverse( panmotors_events()['all'] ), static fn( $e ) => 'cancelled' !== $e['status'] ) ),
+	0,
+	$panmotors_limit
+);
 
 panmotors_render_block(
 	'template-parts/sections/events-intro',
