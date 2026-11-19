@@ -12,7 +12,8 @@
  * card only shows the placeholder.
  *
  * Args (from blocks/contact-form/render.php): title, shortcode, form (name, email, subject,
- * message → label, hint), button, map_note, map_button, map_link, hours (label), preview.
+ * message → label, hint), button, map_note, map_button, map_link, hours (label), notice (a short
+ * line in larger type under the hours, e.g. "Visits by Appointment Only"), preview.
  *
  * @package panmotors
  */
@@ -119,6 +120,9 @@ $panmotors_can_load = $panmotors_query && ( $panmotors_show || $panmotors_auto )
 							</div>
 						<?php endforeach; ?>
 					</dl>
+					<?php if ( '' !== trim( (string) ( $args['notice'] ?? '' ) ) ) : ?>
+						<p class="pm-notice pm-contact-form__notice"><?php echo esc_html( trim( $args['notice'] ) ); ?></p>
+					<?php endif; ?>
 				</div>
 			<?php endif; ?>
 		</div>

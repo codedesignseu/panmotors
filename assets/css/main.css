@@ -3899,6 +3899,18 @@ p {
 	line-height: var(--lh);
 }
 
+/* Notice under the hours (.pm-notice), a step smaller in the narrow card. */
+.pm-contact-form__notice {
+	gap: 14px;
+	padding-top: 22px;
+	border-top: 1px solid color-mix(in srgb, var(--ink) 14.11764706%, transparent);
+	font-size: calc(clamp(22px, 1.9vw, 28px) * var(--h-scale));
+}
+
+.pm-contact-form__notice::before {
+	width: 28px;
+}
+
 @media (max-width: 880px) {
 	.pm-contact-form__card {
 		padding: 40px 24px;

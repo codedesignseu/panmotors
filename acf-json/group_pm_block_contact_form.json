@@ -358,6 +358,26 @@
             "placeholder": "",
             "prepend": "",
             "append": ""
+        },
+        {
+            "key": "field_pm_cf_notice",
+            "label": "Hours card: notice",
+            "name": "cf_notice",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "A short line in larger type under the opening hours, e.g. \"Visits by Appointment Only\". Empty: not shown.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "maxlength": 40,
+            "default_value": "Visits by Appointment Only",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
         }
     ],
     "location": [
@@ -381,5 +401,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1790610863
+    "modified": 1795115413
 }

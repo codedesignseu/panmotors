@@ -34,6 +34,7 @@ panmotors_render_block(
 		// A block saved before this field existed has no value: the field default (with the page).
 		'map_auto'   => false !== get_field( 'cf_map_autoload' ) && '0' !== (string) get_field( 'cf_map_autoload' ),
 		'hours'      => get_field( 'cf_hours_label' ),
+		'notice'     => panmotors_block_value( $block, 'cf_notice' ),
 	),
 	$is_preview
 );

@@ -885,6 +885,8 @@ b_contact_form = block_group('contact-form', 'Contact form and map', [
          instructions='Shown instead of the map when there is no map query. An arrow is added.'),
     text('cf_hours_label', 'Hours card: small red line', width='50', default_value='Showroom hours', maxlength=30,
          instructions='The hours themselves come from {settings} → Opening hours.'),
+    text('cf_notice', 'Hours card: notice', width='50', default_value='Visits by Appointment Only', maxlength=40,
+         instructions='A short line in larger type under the opening hours, e.g. "Visits by Appointment Only". Empty: not shown.'),
 ])
 
 b_events_list = block_group('events-list', 'Events list', [

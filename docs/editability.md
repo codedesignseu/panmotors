@@ -128,7 +128,7 @@ Content architecture: Gutenberg + ACF Blocks (D11, [`blocks.md`](blocks.md)). Up
 | Row labels and actions ("Call us", "Call →") | Contact rows block |
 | Form | Contact form and map block → Form shortcode (admin), else Settings → Technical → Enquiry form shortcode; else a preview form with the block's labels and hints |
 | Map | Settings → Contact → Map embed query; loads only after "Show map" (Google cookies). Empty query: a directions link. Note, button and link texts in the block |
-| Showroom hours card | Settings → Opening hours; the small red line in the block |
+| Showroom hours card | Settings → Opening hours; the small red line and the Notice under the hours (default "Visits by Appointment Only", empty hides it) in the block |
 | Questions | Questions block (heading, questions and answers) |
 | Contact button in the header | shows filled on this page (automatic) |
 | Footer | Page settings → Footer style (Auto: dark) |
