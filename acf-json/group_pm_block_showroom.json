@@ -109,6 +109,26 @@
             "ui": 1,
             "ui_on_text": "Shown",
             "ui_off_text": "Hidden"
+        },
+        {
+            "key": "field_pm_showroom_notice",
+            "label": "Notice",
+            "name": "showroom_notice",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "A short line in larger type above the opening hours, e.g. \"Visits by Appointment Only\". Empty: not shown.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "maxlength": 40,
+            "default_value": "Visits by Appointment Only",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
         }
     ],
     "location": [
@@ -132,5 +152,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1791642406
+    "modified": 1795113808
 }

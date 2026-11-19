@@ -65,7 +65,7 @@ Content architecture: Gutenberg + ACF Blocks (D11, [`blocks.md`](blocks.md)). Up
 | Our Values | Style (Dark cards on Home, Light section on About), heading, short intro (light), Cards go to (dark) | block fields |
 | | Values (small label, title, short text) | Settings → Our Values (one set for every page) |
 | | → arrow | decorative icon (aria-hidden) |
-| About Pan Motors | Media type (Image or Video), photo; for a video: source (an uploaded MP4/WebM, or a YouTube/Vimeo link) and a poster photo; small red line, heading, three highlights, scroll colour fade on/off | block fields |
+| About Pan Motors | Media type (Image or Video), photo; for a video: source (an uploaded MP4/WebM, or a YouTube/Vimeo link) and a poster photo; small red line, heading, three highlights, Notice (larger line under the highlights, default "Visits by Appointment Only"), scroll colour fade on/off | block fields |
 | | Paragraph | Settings → Business → One-sentence description |
 | Events intro | Small red line, heading, short intro, button text and page (empty page: Settings → Events → Events page), how many events (3 by default, up to 6), text when no event is coming up | block fields |
 | | Events (main image, type, start day, month and year, place, title; Postponed / Sold out label), soonest first, cancelled ones left out | Events |
@@ -73,7 +73,7 @@ Content architecture: Gutenberg + ACF Blocks (D11, [`blocks.md`](blocks.md)). Up
 | Pan Motors Live | Small red line, heading, Instagram button text, posts (video/photo, link, caption, likes, comments) | block fields |
 | | Instagram link | Settings → Social → Instagram |
 | | ♥ ✎ | decorative icons (aria-hidden; "likes"/"comments" screen-reader text) |
-| The Showroom | Small red line, heading, intro, photos, show opening hours | block fields; captions from Media → Caption |
+| The Showroom | Small red line, heading, intro, photos, show opening hours, Notice (larger line above the hours, default "Visits by Appointment Only") | block fields; captions from Media → Caption |
 | | Opening hours rows | Settings → Opening hours |
 | Come And See | Heading, intro, preview form labels, hints and button (until the plugin is connected) | block fields |
 | | Address, phones, email | Settings → Business / Contact |

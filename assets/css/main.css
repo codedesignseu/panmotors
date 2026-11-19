@@ -1385,6 +1385,40 @@ p {
 	}
 }
 
+/* Notice: a short line in larger type that asks for attention ("Visits by Appointment Only"),
+   under the About highlights and above the Showroom hours. A short accent rule leads it. */
+.pm-notice {
+	display: flex;
+	align-items: flex-start;
+	gap: 18px;
+	margin: 0;
+	font-family: var(--font-display);
+	font-size: calc(clamp(24px, 2.2vw, 34px) * var(--h-scale));
+	line-height: 1.15;
+}
+
+.pm-notice::before {
+	content: '';
+	flex: none;
+	width: 40px;
+	height: 1px;
+	margin-top: .6em; /* Level with the first line when the text wraps. */
+	background: var(--accent);
+}
+
+.pm-about__notice {
+	margin-top: 34px;
+}
+
+/* The hours keep their own top margin; the notice takes the space above them. */
+.pm-showroom__notice {
+	margin-top: 76px;
+}
+
+.pm-showroom__notice + .pm-hours {
+	margin-top: 28px;
+}
+
 /* Latest Cars (home): drag slider. */
 .pm-latest {
 	padding: 120px 0 132px;

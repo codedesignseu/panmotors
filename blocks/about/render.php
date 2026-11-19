@@ -27,6 +27,7 @@ panmotors_render_block(
 		'text'    => panmotors_option( 'description' ),
 		'stats'   => panmotors_rows( 'about_stats' ),
 		'fade'    => (bool) get_field( 'about_fade' ),
+		'notice'  => panmotors_block_value( $block, 'about_notice' ),
 	),
 	$is_preview
 );

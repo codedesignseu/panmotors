@@ -613,6 +613,8 @@ b_about = block_group('about', 'About Pan Motors', [
         text('stat_label', 'Line under it', name='label', width='60', maxlength=28, placeholder='Luxury and performance'),
     ], min=0, max=4, button='Add highlight', layout='table',
         instructions='Shown in a row under the paragraph. Three fit best.'),
+    text('about_notice', 'Notice', maxlength=40, default_value='Visits by Appointment Only',
+         instructions='A short line in larger type under the highlights, e.g. "Visits by Appointment Only". Empty: not shown.'),
     true_false('about_fade', 'Scroll colour fade', default=1,
                instructions='The background turns from black to white while scrolling past.'),
 ])
@@ -654,6 +656,8 @@ b_showroom = block_group('showroom', 'The Showroom', [
                          ' The caption under each photo is the image\'s Caption in the media library.'),
     true_false('showroom_hours', 'Opening hours', default=1, on='Shown', off='Hidden',
                instructions='The opening hours from {settings} under the photos.'),
+    text('showroom_notice', 'Notice', maxlength=40, default_value='Visits by Appointment Only',
+         instructions='A short line in larger type above the opening hours, e.g. "Visits by Appointment Only". Empty: not shown.'),
 ])
 
 b_enquire = block_group('enquire', 'Come And See', [

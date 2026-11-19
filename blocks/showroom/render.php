@@ -19,6 +19,7 @@ panmotors_render_block(
 		'intro'   => get_field( 'showroom_intro' ),
 		'photos'  => panmotors_rows( 'showroom_photos' ),
 		'hours'   => (bool) get_field( 'showroom_hours' ),
+		'notice'  => panmotors_block_value( $block, 'showroom_notice' ),
 	),
 	$is_preview,
 	__( 'The Showroom: add photos in the sidebar.', 'panmotors' )

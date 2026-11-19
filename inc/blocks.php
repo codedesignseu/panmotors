@@ -477,3 +477,25 @@ function panmotors_footer_tone() {
 	$tone = panmotors_last_block_tone();
 	return $tone ? $tone : 'light';
 }
+
+/**
+ * A block field's value, or the field's default when this block was saved before the field
+ * existed (its data has no entry for it). A field the client emptied stays empty. For fields
+ * added to blocks already on the site, so they show without editing every page.
+ *
+ * @param array  $block Block passed to render.php.
+ * @param string $name  Field name, e.g. 'about_notice'.
+ * @return mixed
+ */
+function panmotors_block_value( $block, $name ) {
+	$value = get_field( $name );
+	if ( null !== $value && false !== $value && '' !== $value ) {
+		return $value;
+	}
+	$data  = (array) ( $block['data'] ?? array() );
+	$field = acf_get_field( 'field_pm_' . $name );
+	if ( $field && ! array_key_exists( $name, $data ) && ! array_key_exists( $field['key'], $data ) ) {
+		return $field['default_value'] ?? $value;
+	}
+	return $value;
+}

@@ -13,7 +13,7 @@
  *
  * Args (from blocks/about/render.php): image (photo or poster), video (kind 'upload' with src and
  * type, or 'embed' with src; empty for a photo), eyebrow, title, text, stats (rows: value, label),
- * fade.
+ * fade, notice (a short line in larger type under the highlights, e.g. "Visits by Appointment Only").
  *
  * @package panmotors
  */
@@ -69,6 +69,10 @@ if ( ! $panmotors_title && ! $panmotors_image && ! $panmotors_kind ) {
 						</div>
 					<?php endforeach; ?>
 				</dl>
+			<?php endif; ?>
+
+			<?php if ( '' !== trim( (string) ( $args['notice'] ?? '' ) ) ) : ?>
+				<p class="pm-notice pm-about__notice"><?php echo esc_html( trim( $args['notice'] ) ); ?></p>
 			<?php endif; ?>
 		</div>
 	</div>

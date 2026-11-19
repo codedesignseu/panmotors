@@ -6,7 +6,8 @@
  * on the photo and on its blurred background copy. Captions come from the media library.
  *
  * Args (from blocks/showroom/render.php): eyebrow, title, intro, photos (attachment IDs),
- * hours (bool, show the opening hours).
+ * hours (bool, show the opening hours), notice (a short line in larger type above the hours, e.g.
+ * "Visits by Appointment Only").
  *
  * @package panmotors
  */
@@ -129,6 +130,10 @@ $panmotors_arrow = static function ( $dir, $class_name ) {
 			}
 			?>
 		</div>
+
+		<?php if ( '' !== trim( (string) ( $args['notice'] ?? '' ) ) ) : ?>
+			<p class="pm-notice pm-showroom__notice" data-rise><?php echo esc_html( trim( $args['notice'] ) ); ?></p>
+		<?php endif; ?>
 
 		<?php
 		if ( ! empty( $args['hours'] ) ) {
