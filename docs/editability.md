@@ -115,7 +115,7 @@ Content architecture: Gutenberg + ACF Blocks (D11, [`blocks.md`](blocks.md)). Up
 | "Inside": heading, hint, photos | Photo slider block; each photo's caption and alt text in the media library |
 | Opening hours rows | Settings → Opening hours (day and time) |
 | Address, phones, email, directions link | Settings → Contact (address lines: legal name; area, street; city postcode, country) |
-| "Opening hours", "Find us", "Get directions" | Visit block |
+| "Opening hours", "Find us", "Get directions", the Notice under the hours (default "Visits by Appointment Only", empty hides it) | Visit block |
 | "Book A Visit" card: heading, photo, colour, brightness, height, two buttons | Photo call to action block |
 | Footer | Page settings → Footer style (Auto: light) |
 

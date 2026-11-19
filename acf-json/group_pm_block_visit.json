@@ -41,6 +41,26 @@
             "append": ""
         },
         {
+            "key": "field_pm_visit_notice",
+            "label": "Notice",
+            "name": "visit_notice",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "A short line in larger type under the opening hours, e.g. \"Visits by Appointment Only\". Empty: not shown.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "maxlength": 40,
+            "default_value": "Visits by Appointment Only",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
             "key": "field_pm_visit_find_label",
             "label": "Small red line, address",
             "name": "visit_find_label",
@@ -102,5 +122,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1790525817
+    "modified": 1795118256
 }

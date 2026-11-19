@@ -16,6 +16,7 @@ panmotors_render_block(
 	'',
 	array(
 		'hours_label' => get_field( 'visit_hours_label' ),
+		'notice'      => panmotors_block_value( $block, 'visit_notice' ),
 		'find_label'  => get_field( 'visit_find_label' ),
 		'directions'  => get_field( 'visit_directions_label' ),
 	),

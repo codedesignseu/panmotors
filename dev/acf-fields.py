@@ -837,6 +837,8 @@ b_visit = block_group('visit', 'Visit', [
     message('block_visit', 'Hours and address', 'The opening hours, address, phone numbers, email and map link come from '
                                                  '{settings} (Opening hours and Contact), so they match the rest of the site.'),
     text('visit_hours_label', 'Small red line, hours', width='50', default_value='Opening hours', maxlength=30),
+    text('visit_notice', 'Notice', width='50', default_value='Visits by Appointment Only', maxlength=40,
+         instructions='A short line in larger type under the opening hours, e.g. "Visits by Appointment Only". Empty: not shown.'),
     text('visit_find_label', 'Small red line, address', width='50', default_value='Find us', maxlength=30),
     text('visit_directions_label', 'Directions button', width='50', default_value='Get directions', maxlength=24,
          instructions='Opens the Google Maps link from {settings}. An arrow is added. Empty: no button.'),

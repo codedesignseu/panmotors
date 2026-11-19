@@ -1419,6 +1419,10 @@ p {
 	margin-top: 28px;
 }
 
+.pm-visit__notice {
+	margin-top: 34px;
+}
+
 /* Latest Cars (home): drag slider. */
 .pm-latest {
 	padding: 120px 0 132px;

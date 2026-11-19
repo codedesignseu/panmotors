@@ -3,7 +3,8 @@
  * Visit (Showroom, inner-pages §7.3): opening hours left, address and contact right, on paper.
  * Every business fact comes from Pan Motors settings, the same source as the rest of the site.
  *
- * Args (from blocks/visit/render.php): hours_label, find_label, directions (button text).
+ * Args (from blocks/visit/render.php): hours_label, notice (a short line in larger type under the
+ * hours, e.g. "Visits by Appointment Only"), find_label, directions (button text).
  *
  * @package panmotors
  */
@@ -47,6 +48,9 @@ if ( ! $panmotors_hours && ! $panmotors_lines ) {
 						</div>
 					<?php endforeach; ?>
 				</dl>
+				<?php if ( '' !== trim( (string) ( $args['notice'] ?? '' ) ) ) : ?>
+					<p class="pm-notice pm-visit__notice"><?php echo esc_html( trim( $args['notice'] ) ); ?></p>
+				<?php endif; ?>
 			</div>
 		<?php endif; ?>
 
